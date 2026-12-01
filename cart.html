@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Keranjang pemesanan seragam olahraga SIPESTA.">
+    <title>SIPESTA | Keranjang</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                SIPE<span>STA</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="product.html">Produk</a>
+                <a href="cart.html" class="active">
+                    Keranjang
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PAGE HEADER -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Keranjang Pesanan</h1>
+                <p>Periksa kembali ukuran dan jumlah seragam yang akan dipesan.</p>
+            </div>
+        </section>
+
+        <!-- CART CONTENT -->
+        <section class="container section">
+
+            <div id="cart-list" class="cart-list">
+                <!-- Daftar produk ditampilkan melalui JavaScript -->
+            </div>
+
+            <!-- EMPTY CART -->
+            <div id="empty-cart" class="empty-state" style="display: none;">
+                <h3>Keranjang Masih Kosong</h3>
+                <p style="color: #64748b; margin-bottom: 20px;">
+                    Kamu belum menambahkan produk ke keranjang.
+                </p>
+
+                <a href="product.html" class="btn btn-primary">
+                    Pilih Produk
+                </a>
+            </div>
+
+            <!-- CART SUMMARY -->
+            <div class="cart-summary">
+
+                <h2 style="color: #172554; margin-bottom: 18px;">
+                    Ringkasan Pesanan
+                </h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <strong id="cart-subtotal">Rp0</strong>
+                </div>
+
+                <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 15px 0;">
+
+                <div class="summary-row summary-total">
+                    <span>Total</span>
+                    <strong id="cart-total">Rp0</strong>
+                </div>
+
+                <p class="simulation-note">
+                    *Total menggunakan harga simulasi untuk keperluan
+                    demonstrasi prototipe.
+                </p>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px;">
+
+                    <a href="product.html" class="btn btn-secondary">
+                        Tambah Produk
+                    </a>
+
+                    <a href="checkout.html" class="btn btn-primary">
+                        Lanjutkan Pemesanan
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>SIPESTA - Sistem Informasi Pemesanan Seragam Olahraga</p>
+        <p>Prototipe E-Business | SMP Kristen Tomohon</p>
+        <p>© 2026 SIPESTA. Dibuat untuk keperluan akademik.</p>
+    </footer>
+
+</body>
+</html>

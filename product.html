@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Informasi dan pemesanan seragam olahraga SIPESTA.">
+    <title>SIPESTA | Produk</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                SIPE<span>STA</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="product.html" class="active">Produk</a>
+                <a href="cart.html">
+                    Keranjang
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PAGE HEADER -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Produk Seragam Olahraga</h1>
+                <p>Informasi produk dan pilihan ukuran seragam olahraga.</p>
+            </div>
+        </section>
+
+        <!-- PRODUCT SECTION -->
+        <section class="container">
+
+            <div class="product-layout">
+
+                <!-- PRODUCT IMAGE -->
+                <div>
+                    <img
+                        src="seragam-olahraga.jpg"
+                        alt="Seragam olahraga"
+                        class="product-image"
+                    >
+                </div>
+
+                <!-- PRODUCT DETAILS -->
+                <div class="product-details">
+
+                    <h2>Seragam Olahraga</h2>
+
+                    <p>
+                        Seragam olahraga untuk siswa SMP Kristen Tomohon.
+                        Silakan pilih ukuran dan jumlah pesanan sesuai
+                        kebutuhan.
+                    </p>
+
+                    <div class="product-price">
+                        Rp150.000
+                    </div>
+
+                    <p class="simulation-note">
+                        *Harga di atas merupakan harga simulasi untuk
+                        keperluan demonstrasi prototipe, bukan harga resmi sekolah.
+                    </p>
+
+                    <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 22px 0;">
+
+                    <!-- SIZE SELECTION -->
+                    <div class="form-group">
+                        <label>Pilih Ukuran</label>
+
+                        <div class="size-options">
+                            <button type="button" class="size-option" data-size="S">S</button>
+                            <button type="button" class="size-option" data-size="M">M</button>
+                            <button type="button" class="size-option" data-size="L">L</button>
+                            <button type="button" class="size-option" data-size="XL">XL</button>
+                            <button type="button" class="size-option" data-size="XXL">XXL</button>
+                        </div>
+
+                        <input
+                            type="hidden"
+                            id="selected-size"
+                            value=""
+                        >
+
+                        <p class="simulation-note">
+                            *Pilihan ukuran ini masih berupa contoh dan perlu
+                            disesuaikan dengan ukuran resmi dari sekolah.
+                        </p>
+                    </div>
+
+                    <!-- QUANTITY -->
+                    <div class="form-group">
+                        <label for="product-quantity">Jumlah Pesanan</label>
+
+                        <input
+                            type="number"
+                            id="product-quantity"
+                            class="form-control"
+                            value="1"
+                            min="1"
+                            max="3"
+                        >
+
+                        <p class="simulation-note">
+                            *Batas maksimal 3 potong merupakan pengaturan
+                            sementara pada prototipe.
+                        </p>
+                    </div>
+
+                    <!-- MESSAGE -->
+                    <div id="product-message" class="message"></div>
+
+                    <!-- ADD TO CART -->
+                    <button
+                        type="button"
+                        class="btn btn-primary"
+                        style="width: 100%;"
+                        onclick="addToCart()"
+                    >
+                        Tambahkan ke Keranjang
+                    </button>
+
+                    <a
+                        href="cart.html"
+                        class="btn btn-secondary"
+                        style="width: 100%; text-align: center; margin-top: 12px;"
+                    >
+                        Lihat Keranjang
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>SIPESTA - Sistem Informasi Pemesanan Seragam Olahraga</p>
+        <p>Prototipe E-Business | SMP Kristen Tomohon</p>
+        <p>© 2026 SIPESTA. Dibuat untuk keperluan akademik.</p>
+    </footer>
+
+</body>
+</html>
